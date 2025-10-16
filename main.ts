@@ -226,7 +226,7 @@ input.onButtonPressed(Button.AB, function on_button_pressed_ab() {
                 led.unplot(clanok[0], clanok[1])
                 clanok[0] = clanok[0] + 1
                 led.plot(clanok[0], clanok[1])
-                if (clanok == had[-1]) {
+                if (clanok == had[had.length - 1]) {
                     if (jablko == true) {
                         had.push([clanok[0] - 1, clanok[1]])
                         led.plot(clanok[0] - 1, clanok[1])

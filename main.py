@@ -177,7 +177,7 @@ def on_button_pressed_ab():
                     led.unplot(clanok[0], clanok[1])
                     clanok[0]=clanok[0]+1
                     led.plot(clanok[0], clanok[1])
-                    if clanok == had[-1]:
+                    if clanok == had[len(had)-1]:
                         if jablko==True:
                             had.append([clanok[0]-1, clanok[1]])
                             led.plot(clanok[0]-1, clanok[1])
